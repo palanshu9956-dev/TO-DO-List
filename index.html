@@ -1,27 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>To Do List</title>
-
-    <!-- Font Awesome for X icon -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="toDoList">
-        <h2>My To-Do List</h2>
+  <div class="todo-container">
+    <input type="text" id="taskInput" placeholder="Enter your task here">
+    <button id="addTaskBtn">Add Task</button>
 
-        <div class="addTask">
-            <input type="text" placeholder="Add your task">
-            <button>Add Task</button>
-        </div>
+    <h3>Your tasks</h3>
+    <div id="taskList"></div>
+  </div>
 
-        <div class="taskList"></div>
-    </div>
-
-    <script src="scrpit.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
